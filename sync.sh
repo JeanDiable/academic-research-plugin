@@ -15,6 +15,7 @@ SEARCH_SKILLS=(
     paper-polishing
     citation-assistant
     homework-machine
+    idea-to-proposal
 )
 
 for skill in "${SEARCH_SKILLS[@]}"; do
