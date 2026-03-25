@@ -16,6 +16,7 @@ SEARCH_SKILLS=(
     citation-assistant
     homework-machine
     idea-to-proposal
+    rebuttal
 )
 
 for skill in "${SEARCH_SKILLS[@]}"; do
